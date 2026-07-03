@@ -1,0 +1,5 @@
+exposure	outcome	id.exposure	id.outcome	samplesize	SNP	b	se	p
+BAG2 expression (Artery Tibial; SMR query)	Coronary artery disease (SPA)	BAG2_TIBIAL	ebi-a-GCST90013868	352063	rs223282	-0.636467475910264	0.0904180977686156	1.93401899874501e-12
+BAG2 expression (Artery Tibial; SMR query)	Coronary artery disease (SPA)	BAG2_TIBIAL	ebi-a-GCST90013868	352063	rs223293	-0.541695250950231	0.0829680401954631	6.62266800389678e-11
+BAG2 expression (Artery Tibial; SMR query)	Coronary artery disease (SPA)	BAG2_TIBIAL	ebi-a-GCST90013868	352063	rs79471637	-0.553657797020855	0.0897211670712184	6.79145818558052e-10
+BAG2 expression (Artery Tibial; SMR query)	Coronary artery disease (SPA)	BAG2_TIBIAL	ebi-a-GCST90013868	352063	All	-0.574540482158963	0.070549520170021	3.83093179267696e-16

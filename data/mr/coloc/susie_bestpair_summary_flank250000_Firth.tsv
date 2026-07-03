@@ -1,0 +1,2 @@
+flank_bp	lead_snp	lead_chr	lead_bp	window_start	window_end	nsnps	best_hit1	best_hit2	best_PP_H4	best_PP_H3	mean_abs_r	sdY_eqtl
+250000	rs223289	6	57106426	56856426	57356426	242	rs79471637	rs79471637	1	0	0.156838860475093	0.380894467212563

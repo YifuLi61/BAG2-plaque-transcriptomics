@@ -1,0 +1,3 @@
+id.exposure	id.outcome	outcome	exposure	method	Q	Q_df	Q_pval
+BAG2_TIBIAL	ebi-a-GCST90013868	Coronary artery disease (SPA)	BAG2 expression (Artery Tibial; SMR query)	MR Egger	0.0172021677403403	1	0.895651083652879
+BAG2_TIBIAL	ebi-a-GCST90013868	Coronary artery disease (SPA)	BAG2 expression (Artery Tibial; SMR query)	Inverse variance weighted	1.25703218877538	2	0.533382703636779

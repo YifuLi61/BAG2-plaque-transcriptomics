@@ -1,0 +1,2 @@
+flank_bp	lead_snp	lead_chr	lead_bp	window_start	window_end	nsnps	PP_H3	PP_H4	PP_source	mean_abs_r	sdY_eqtl	common_snps	cap_snps	kept_by_1kg	after_align	z1_min	z1_max	z2_min	z2_max
+250000	rs223289	6	57106426	56856426	57356426	242	0.999999999998181	2.02629483298099e-12	summary	0.156838860475093	0.380894467212563	855	800	689	242	-3.42517910138431	3.68625311720698	-5.24105275293575	5.0396052669325
